@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/georgia-tech-engineering-resume-template?ref=github)
 
-![Georgia Tech Engineering Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261b8-f8a5-7288-963d-2167fa3b1498/1797061270174.webp)
+![Georgia Tech Engineering Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261b8-f8a5-7288-963d-2167fa3b1498/1797154243886.webp)
 
 [Download the sample PDF](georgia-tech-engineering-resume-template.pdf)
 
