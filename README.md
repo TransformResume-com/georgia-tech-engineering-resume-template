@@ -10,6 +10,14 @@
 
 A dense one-page resume for engineering students. Bold capital section titles, organizations with roles and dates on one line, and tight bullets for internships, leadership and projects. Fits a full page of experience for internships and co-ops.
 
+## Who this is for
+
+Students and graduates of Georgia Tech Engineering (GEORGIA TECH) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Georgia Tech Engineering resume template, Georgia Tech Engineering resume, Georgia Tech Engineering CV, GEORGIA TECH resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
